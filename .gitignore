@@ -1,0 +1,15 @@
+# 编译产物
+*.hex
+*.uf2
+*.elf
+*.bin
+*.zip
+build/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
